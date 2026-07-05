@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Series Hub</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #000;
+    color: white;
+    overflow-y: auto;
+}
+
+/* PARTICLES */
+#particles {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(90deg, #e50914, #7a0008);
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* CONTAINER */
+.container {
+    width: 92%;
+    margin: auto;
+    padding: 30px 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 16px;
+    padding: 18px;
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+/* BUTTON */
+.download {
+    display: inline-block;
+    margin: 6px;
+    padding: 9px 14px;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #e50914, #ff2a2a);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 12px;
+    transition: 0.2s;
+}
+
+.download:active {
+    transform: scale(0.85);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px;
+    font-size: 12px;
+    color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="particles"></canvas>
+
+<header>
+🎬 SERIES HUB
+</header>
+
+<div class="container">
+
+    <div class="card">
+        <h3>Money Heist: Berlin (Season 1)</h3>
+        <a class="download" href="https://storage.googleapis.com/photos-web-downloads-anonymous/20260705T054537.701Z/4133399871716478688/8e83add0-1516-4c79-8451-c2c77c5800b2/1/fdaadc32-7f31-40a8-9b20-4fd2d2a650c4">⬇ Download 1080p</a>
+        <a class="download" href="https://storage.googleapis.com/photos-web-downloads-anonymous/20260704T170956.497Z/4133399871716478688/28104952-7598-4784-84a3-2859fe86a987/1/2f5d9634-5e23-438e-bfa6-0a52921bddd5">⬇ Download 720p</a>
+    </div>
+
+    <div class="card">
+        <h3>Money Heist: Berlin (Season 2)</h3>
+        <a class="download" href="https://new6.filesdl.top/cloud/YcpkI2AhjJ">⬇ Download 1080p</a>
+        <a class="download" href="https://new6.filesdl.top/cloud/TmEbrMgv80">⬇ Download 720p</a>
+    </div>
+
+  
+
+</div>
+
+<footer>
+⚡ 720p & 1080p Download UI
+</footer>
+
+<script>
+const canvas = document.getElementById("particles");
+const ctx = canvas.getContext("2d");
+
+canvas.width = window.innerWidth;
+canvas.height = window.innerHeight;
+
+let particles = [];
+
+for(let i=0;i<60;i++){
